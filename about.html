@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About - Aplikasi Kriptografi</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <h1><a href="index.html" class="hero-home">Aplikasi Kriptografi V.<span id="app-year">2026</span></a></h1>
+      <p class="subtitle">Dibuat oleh : DWY MUTIA DITA (NIM: 2255201245)</p>
+    </div>
+  </header>
+
+  <nav class="top-nav">
+    <div class="container nav-inner">
+      <div class="nav-left">
+        <a href="index.html" class="nav-home" aria-label="Home"><span class="site-icon">🔐</span></a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="caesar.html">Caesar Cipher</a></li>
+        <li><a href="vigenere.html">Vigenere</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+      </ul>
+      <div class="search-wrap">
+        <input id="search" type="text" placeholder="Search" aria-label="Search" />
+        <button id="searchBtn" class="btn primary">Search</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container main-area">
+    <section class="about-section">
+      <div class="about-grid">
+        <aside class="about-profile profile-card">
+          <div class="avatar">
+            <img src="avatar.png" alt="Avatar Dwy Mutia Dita" width="120" height="120" loading="lazy" />
+          </div>
+          <div class="profile-body">
+            <h3>DWY MUTIA DITA</h3>
+            <p class="muted">NIM: 2255201245</p>
+            <p class="about-tag">Mahasiswa Teknik Informatika</p>
+            <div class="profile-actions">
+              <a href="mailto:dwymutiadita@student.university.ac.id" class="btn primary">📧 Kirim Email</a>
+            </div>
+            <div class="profile-meta">
+              <p><strong>Keahlian</strong></p>
+              <ul class="meta-list">
+                <li>JavaScript</li>
+                <li>HTML & CSS</li>
+                <li>Kriptografi Klasik</li>
+                <li>Web Development</li>
+              </ul>
+            </div>
+          </div>
+        </aside>
+
+        <article class="about-content feature">
+          <h3>🔐 Tentang Aplikasi Kriptografi</h3>
+
+          <div class="about-body">
+            <p>Selamat datang di <strong>Aplikasi Kriptografi</strong>! Aplikasi web edukasi ini dikembangkan untuk
+              memahami fondasi keamanan informasi melalui implementasi algoritma kriptografi klasik yang telah digunakan
+              selama berabad-abad.</p>
+
+            <h4>📜 Sejarah Kriptografi Klasik</h4>
+            <p><strong>Caesar Cipher</strong> dinamai dari Julius Caesar yang menggunakannya untuk komunikasi militer
+              rahasia pada abad ke-1 SM. Dengan pergeseran huruf sederhana (biasanya 3 posisi), pesan dapat
+              disembunyikan dari musuh yang tidak mengetahui kunci.</p>
+            <p><strong>Vigenere Cipher</strong> dikembangkan oleh Giovan Battista Bellaso pada abad ke-16 dan
+              dipopulerkan oleh Blaise de Vigenère. Cipher ini dianggap "unbreakable" selama 300 tahun hingga Charles
+              Babbage berhasil memecahkannya pada tahun 1854.</p>
+
+            <h4>🔍 Perbandingan Algoritma</h4>
+            <table style="width: 100%; border-collapse: collapse; margin: 16px 0;">
+              <thead>
+                <tr style="background: #f5f5f5;">
+                  <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">Aspek</th>
+                  <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">Caesar Cipher</th>
+                  <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">Vigenere Cipher</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="padding: 10px; border: 1px solid #ddd;"><strong>Jenis</strong></td>
+                  <td style="padding: 10px; border: 1px solid #ddd;">Monoalphabetic Substitution</td>
+                  <td style="padding: 10px; border: 1px solid #ddd;">Polyalphabetic Substitution</td>
+                </tr>
+                <tr style="background: #fafafa;">
+                  <td style="padding: 10px; border: 1px solid #ddd;"><strong>Kunci</strong></td>
+                  <td style="padding: 10px; border: 1px solid #ddd;">Angka (0-25)</td>
+                  <td style="padding: 10px; border: 1px solid #ddd;">Kata/Frasa</td>
+                </tr>
+                <tr>
+                  <td style="padding: 10px; border: 1px solid #ddd;"><strong>Keamanan</strong></td>
+                  <td style="padding: 10px; border: 1px solid #ddd;">Sangat Lemah (26 kemungkinan)</td>
+                  <td style="padding: 10px; border: 1px solid #ddd;">Lemah (rentan frequency analysis)</td>
+                </tr>
+                <tr style="background: #fafafa;">
+                  <td style="padding: 10px; border: 1px solid #ddd;"><strong>Kompleksitas</strong></td>
+                  <td style="padding: 10px; border: 1px solid #ddd;">Sangat Sederhana</td>
+                  <td style="padding: 10px; border: 1px solid #ddd;">Sedang</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <h4>⚠️ Kerentanan Keamanan</h4>
+            <ul class="icon-list">
+              <li><strong>Brute Force Attack</strong> - Caesar cipher hanya memiliki 25 kemungkinan kunci, dapat
+                dipecahkan dalam hitungan detik.</li>
+              <li><strong>Frequency Analysis</strong> - Huruf yang sering muncul (seperti E, A, T dalam bahasa Inggris)
+                dapat mengungkap pola enkripsi.</li>
+              <li><strong>Kasiski Examination</strong> - Metode untuk menemukan panjang kunci Vigenere dengan mencari
+                pola berulang.</li>
+              <li><strong>Index of Coincidence</strong> - Teknik statistik untuk mengidentifikasi panjang kunci dan
+                memecahkan Vigenere cipher.</li>
+            </ul>
+
+            <h4>🌐 Kriptografi Modern vs Klasik</h4>
+            <p>Algoritma modern seperti <strong>AES (Advanced Encryption Standard)</strong>, <strong>RSA</strong>, dan
+              <strong>ChaCha20</strong> menggunakan prinsip matematika kompleks dengan kunci 128-256 bit, membuat brute
+              force attack membutuhkan waktu ribuan tahun bahkan dengan superkomputer.
+            </p>
+            <p>Perbedaan utama:</p>
+            <ul class="icon-list">
+              <li><strong>Panjang Kunci</strong>: Klasik (1-26 karakter) vs Modern (128-256 bit)</li>
+              <li><strong>Kompleksitas</strong>: Substitusi sederhana vs Operasi matematika kompleks (XOR, permutasi,
+                substitusi berlapis)</li>
+              <li><strong>Kecepatan</strong>: Manual/sederhana vs Optimasi hardware (AES-NI)</li>
+            </ul>
+
+            <h4>💼 Penerapan Praktis Kriptografi</h4>
+            <ul class="icon-list">
+              <li><strong>HTTPS/TLS</strong> - Mengamankan komunikasi web (banking, e-commerce, email)</li>
+              <li><strong>VPN</strong> - Enkripsi koneksi internet untuk privasi</li>
+              <li><strong>Messaging Apps</strong> - WhatsApp, Signal menggunakan end-to-end encryption</li>
+              <li><strong>Password Hashing</strong> - bcrypt, Argon2 untuk menyimpan password dengan aman</li>
+              <li><strong>Blockchain</strong> - Cryptocurrency menggunakan kriptografi asimetris (public/private key)
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <small>© <span id="footer-year">2026</span> Aplikasi Kriptografi - Dwy Mutia Dita</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
